@@ -1,0 +1,29 @@
+# Ignore Windows system files
+Thumbs.db
+Desktop.ini
+
+# Ignore log files
+*.log
+
+# Ignore temporary files
+*.tmp
+*.bak
+
+# Ignore Python cache if any scripts
+__pycache__/
+*.pyc
+
+# Ignore node_modules if any Node.js projects
+node_modules/
+
+# Ignore Minikube cluster data
+.minikube/
+
+# Ignore Terraform or cloud state files if you add IaC later
+*.tfstate
+*.tfstate.backup
+.plan
+.terraform/
+
+# Ignore OS generated files
+.DS_Store
